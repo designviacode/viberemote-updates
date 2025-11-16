@@ -7,5 +7,17 @@
     <link>https://designviacode.github.io/viberemote-updates/</link>
     <description>Latest updates for VibeRemote</description>
     <language>en</language>
+    <item>
+      <title>Version 1.0</title>
+      <description><![CDATA[]]></description>
+      <pubDate>Sun, 16 Nov 2025 23:13:02 +0000</pubDate>
+      <enclosure
+        url="https://designviacode.github.io/viberemote-updates/VibeRemote-1.0.dmg"
+        sparkle:version="1"
+        sparkle:shortVersionString="1.0"
+        length="25993186"
+        type="application/octet-stream"
+        sparkle:edSignature="s63ledblDGS94S5WZ2+wrLg8yL23qM3GWcaFIuP0vTA5YYXD0iUORc6dfG+QXElwCKUEDa68aVLZ7xEt9XOyAg=="/>
+    </item>
   </channel>
 </rss>
