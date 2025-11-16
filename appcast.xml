@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+     xmlns:sparkle="https://sparkle-project.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>VibeRemote Updates</title>
+    <link>https://designviacode.github.io/viberemote-updates/</link>
+    <description>Latest updates for VibeRemote</description>
+    <language>en</language>
+  </channel>
+</rss>
